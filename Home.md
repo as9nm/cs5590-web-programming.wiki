@@ -1,5 +1,6 @@
 # I have installed github desktop app.
 ## I have installed web storm.
 ### created repository in remote Github.
-![](https://github.com/as9nm/cs5590-web-programming/blob/master/Source/sample.txt)
+
+
 
