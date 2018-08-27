@@ -12,7 +12,7 @@ https://github.com/as9nm/cs5590-web-programming/blob/master/Source/first%20task/
 ## Task 2
 ##  Added the Notification Icon, my Image and recently opened tabs below google search bars
 https://github.com/as9nm/cs5590-web-programming/blob/master/Source/GoogleTask/index.html
-https://github.com/as9nm/cs5590-web-programming/blob/master/documentation/google.PNG
+![](https://github.com/as9nm/cs5590-web-programming/blob/master/documentation/google.PNG)
 
 # Task3 Edited the reference tic-tac-toe code and removed borders.
 https://github.com/as9nm/cs5590-web-programming/blob/master/Source/tic%20tac%20toe/ICS3.html
