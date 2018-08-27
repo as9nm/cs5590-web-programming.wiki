@@ -8,6 +8,8 @@ https://github.com/as9nm/cs5590-web-programming/blob/master/Source/first%20task/
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/documentation/task1.n.PNG)
 ## Used the source code in order to run the starter code given in the In-class folder with Webstorm
 ### Added the Notification Icon, my Image and recently opened tabs below google search bars
+https://github.com/as9nm/cs5590-web-programming/blob/master/Source/GoogleTask/index.html
+
 
 #Task1
 https://github.com/as9nm/cs5590-web-programming/commit/50c90ae8a209f6383fd4f9ae69a57c9f7c7478b7
