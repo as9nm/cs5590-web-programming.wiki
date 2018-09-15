@@ -2,7 +2,7 @@
 
 ### Designed a log-in page for getting access to the website. 
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/login.html
- https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/Log-in.PNG
+ ![](https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/Log-in.PNG)
 
 ### Wrote code for Signing up a new user. 
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/Newsignin.html
