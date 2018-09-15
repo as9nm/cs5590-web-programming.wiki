@@ -25,7 +25,7 @@
  
 ### Provided Order Status and my order pages for the user convenience.
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/orders.html
- https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/orders.PNG
+ ![](https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/orders.PNG)
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/myorders.html
  ![](https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/My%20Orders.PNG)
 
