@@ -18,9 +18,9 @@
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/boysdresses.html
 ![]( https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/BOYS.PNG)
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/girlsdresses.html
-![]( https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/BOYS.PNG)
- https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/womendress.html
+ ![](https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/Girl.PNG)
  https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/mendresses.html
+ https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/womendress.html
  ![](https://github.com/as9nm/cs5590-web-programming/blob/master/LAB1/OUTPUT/Women.PNG)
  
 ### Provided Order Status and my order pages for the user convenience.
