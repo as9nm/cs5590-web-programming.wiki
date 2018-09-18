@@ -3,6 +3,7 @@
 Added the Pending and Deletion buttons to the output.
 
 https://github.com/as9nm/cs5590-web-programming/blob/master/ICP4/Basic%20Calculator/calc.html
+
 https://github.com/as9nm/cs5590-web-programming/blob/master/ICP4/Basic%20Calculator/calc.js
 
 
@@ -12,7 +13,9 @@ https://github.com/as9nm/cs5590-web-programming/blob/master/ICP4/Basic%20Calcula
 Used BootStrap elements and library to make the output appealing.
 
 https://github.com/as9nm/cs5590-web-programming/blob/master/ICP4/ToDo%20List/script.js
+
 https://github.com/as9nm/cs5590-web-programming/blob/master/ICP4/ToDo%20List/style.css
+
 https://github.com/as9nm/cs5590-web-programming/blob/master/ICP4/ToDo%20List/todo.html
 
 
