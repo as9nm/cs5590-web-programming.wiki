@@ -6,4 +6,6 @@
 ## if we drag the d to the target node then the ghost circle will be initiated.ater droping the ghost circle will disappear and the node will be attached to the new parent node.
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP7/end%20drag.PNG)
 # the dragging and dropping output is presened here
+![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP7/Output/Dragging.png)
+
 
