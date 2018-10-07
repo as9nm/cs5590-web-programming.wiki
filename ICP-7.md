@@ -2,4 +2,7 @@
 
 # Drag and Drop
 ## For the drag and drop I took the function called initiatedrag and passed the parameters d,domnode which is the parent node and target node.
+![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP7/initate%20drag%20(1).PNG)
+## if we drag the d to the target node then the ghost circle will be initiated.ater droping the ghost circle will disappear and the node will be attached to the new parent node.
+# the dragging and dropping output is presened here
 
