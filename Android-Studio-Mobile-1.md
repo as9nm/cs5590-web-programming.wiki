@@ -27,5 +27,5 @@ If the validation flag is true or if the given username and password is correct.
 ## This is the virtual device output if the entered details were wrong.
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP%202-1/Mobile_Lesson1/OUTPUT/wrong%20credentials%20output.JPG)
 
-# Youtube Link
+# Youtube Link for the video is provided below
 https://www.youtube.com/watch?v=BIBX5Sp5aeQ
