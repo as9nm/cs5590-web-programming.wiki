@@ -14,3 +14,7 @@
 ## The order confirmation is sent by an internal electronic mail and the order summary can be seen there
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP2-2/documentation/emulator%203.JPG)
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP2-2/documentation/gmail%20coutput.JPG)
+
+
+
+Thank You.
