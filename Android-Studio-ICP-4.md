@@ -9,6 +9,7 @@ Here, we will be modifying the cameraActivity class to capture the image.
 ## 3. Audio(Microphone):
 Here, we will be modifying the AudioRecordingActivity class to record and replay the audio.
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP2-4-Mobile/Documentation/Record1.PNG)
+
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP2-4-Mobile/Documentation/Auto%20Record.PNG)
 Here, the system will first ask for permission. It will be used to record and play the audio which will be recorded by using the Microphone.
 ![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP2-4-Mobile/Documentation/Audio%2C.PNG)
