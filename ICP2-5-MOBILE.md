@@ -1,5 +1,6 @@
 # Added the functions like the update and delete for the employee and employer details
 ### 1)This is the main activity page which can redirect to the other pages like employer and employee
+![](https://github.com/as9nm/cs5590-web-programming/blob/master/ICP2-5-Mobile/mobileICP5-master/Source/ScreenShots/firebase/main%20activity%20page.JPG)
 ### 2)This is the code for adding the employer details
 ### This is the code adding the employee details
 ### 3)These are the XML pages that I have created
